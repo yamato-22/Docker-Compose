@@ -1,0 +1,22 @@
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+
+# Файлы, специфичные для IDE
+.idea/
+
+# Виртуальная среда
+.venv/
+venv/
+
+# Файлы конфигурации
+.env
+app.env
+
+# Исключаем статические и медиа файлы
+media/
+static/
